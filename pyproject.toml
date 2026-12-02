@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "classical-acceptance-sampling"
+version = "0.2.0"
+authors = [{name = "ZviMeir"}]
+license = {file = "LICENSE"}
+description = "Educational classical single acceptance sampling plan designer"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "scipy>=1.10",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/zvimeir/acceptance-sampling-classic"
+Repository = "https://github.com/zvimeir/acceptance-sampling-classic"
+Issues = "https://github.com/zvimeir/acceptance-sampling-classic/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
